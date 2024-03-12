@@ -1,1 +1,11 @@
-Visão Computacional
+# Visão Computacional
+
+<p>A visão computacional, uma subárea da computação visual, permite que os computadores interpretem e compreendam o mundo visual ao seu redor. Essa é uma tecnologia que vem ganhando bastante atenção nos últimos tempos e conquistando um amplo espaço no mercado. Esse crescimento faz com que cada vez mais áreas sejam afetadas por essa ferramenta. Uma dessas áreas é a medicina, que tem sido alvo de muitos estudos e testes para melhorar a eficiência e praticidade de diversos tipos de tratamentos.</p>
+<p>Um exemplo notável do uso da visão computacional na saúde é na questão de reabilitação de lesões utlizando métodos de reconhecimento de postura e rastramento de movimento. Utilizando câmeras e algoritmos avançados, os terapeutas podem monitorar com precisão os movimentos dos pacientes durante a terapia física. Isso permite uma avaliação objetiva do progresso do paciente e a personalização dos exercícios de reabilitação para atender às suas necessidades específicas. Em um estudo feito por Manuli et al que teve como objetivo analisar a possibilidade de recuperação de paciente que sofreram um AVC utilizando auxílio de IA e visão computacional, foi descrito nos resultados uma melhora significativa dos pacientes que utilizaram os metódos utilizando a computação sobre os pacientes que foram tratados pelos métodos tradicionais.</p>
+<p>Em resumo, a visão computacional está transformando a reabilitação de lesões na área da saúde, oferecendo novas possibilidades para a recuperação e melhorando a qualidade de vida dos pacientes. Com sua capacidade de análise visual avançada, essa tecnologia promete continuar impulsionando avanços significativos na medicina e na assistência médica.</p>
+<br>
+
+## Fontes: 
+### [Visão Computacional na saúde](https://medium.com/dados-e-saude/vis%C3%A3o-computacional-na-sa%C3%BAde-6192ac8bd6d4)
+### [Visão Computacional em Hospitais: Aplicações e Soluções](https://pt.linkedin.com/pulse/vis%C3%A3o-computacional-em-hospitais-aplica%C3%A7%C3%B5es-e-solu%C3%A7%C3%B5es-salema-no5uf#:~:text=Diagn%C3%B3stico%20de%20Imagens%20M%C3%A9dicas%3A%20Atrav%C3%A9s,acelerar%20o%20processo%20de%20tratamento.)
+### [SISTEMA DE REABILITAÇÃO MOTORA UTILIZANDO VISÃO COMPUTACIONAL](https://repositorio.up.edu.br/jspui/bitstream/123456789/3730/1/PRZ_REABILITACAO_MOTORA.pdf)
