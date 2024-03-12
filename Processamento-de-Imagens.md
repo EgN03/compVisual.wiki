@@ -14,4 +14,6 @@
 ### [Visão computacional: histórico, modelo e cenário contemporâneo - Coruja Informa](https://www.each.usp.br/petsi/jornal/?p=2872)
 ### [Sistema sensorial - Órgãos captam estímulos e informações - Uol](https://educacao.uol.com.br/disciplinas/biologia/sistema-sensorial-orgaos-captam-estimulos-e-informacoes.htm)
 ### [Introdução ao Processamento de Imagens - INPE](https://www.dpi.inpe.br/spring/portugues/tutorial/introducao_pro.html)
+### [Como as imagens do telescópio James Webb são coloridas? - Tecmundo](https://www.tecmundo.com.br/ciencia/265925-imagens-telescopio-james-webb-coloridas.htm)
+
 
