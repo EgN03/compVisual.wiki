@@ -8,6 +8,8 @@ A Computação Gráfica (CG) tem uma ampla gama de aplicações em diversos seto
 
 <p> Além disso, a Computação Gráfica desempenha um papel fundamental em diversas áreas, como entretenimento - incluindo filmes, jogos, animações, efeitos visuais, RV e RA -, indústria - abrangendo design de produtos, arquitetura e engenharia -, e ciência - com visualização de dados, simulação de processos e medicina. A Computação Gráfica é uma ferramenta poderosa que transforma nossa maneira de nos comunicar, trabalhar, aprender e nos divertir. Sua capacidade de criar imagens realistas, ambientes imersivos e experiências interativas redefine constantemente os limites do possível. E à medida que continuamos a avançar, a CG promete moldar o futuro da sociedade com aplicações inovadoras que ainda nem conseguimos conceber.<p> 
 
+![image](https://github.com/EgN03/compVisual/assets/83346303/b0d6945f-c4d7-40ed-a022-401ff8aedaca)
+
 
 ## Fontes: 
 ### [O que é computação gráfica - Voitoo](https://www.voitto.com.br/blog/artigo/o-que-e-computacao-grafica )
