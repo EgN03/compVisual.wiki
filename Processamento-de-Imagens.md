@@ -7,6 +7,9 @@
 
 <p>A aplicação discorrida foi escolhida por estar presente em duas áreas que me chamam muito a atenção, jogos e astronomia. Acho interessante como dados que estão a milhares de anos luz podem ser obtidos e transformados em imagens belíssimas. Além disso, me fascina como os jogos podem nos deixar tão imersos em um mundo que não é o real.<p>
 
+<img
+src="https://github.com/EgN03/compVisual/assets/83680107/eac1bb73-b8b2-458a-b1da-8a16d8b66b38">
+
 ## Fontes: 
 ### [Visão Computacional e Processamento de Imagens - Didática Tech](https://didatica.tech/visao-computacional-e-processamento-de-imagens/ )
 ### [Computação Gráfica, Processamento de Imagens, Visão Computacional & Cia - Universidade da Tecnologia](https://universidadedatecnologia.com.br/computacao-grafica-processamento-de-imagens-visao-computacional-cia/)
