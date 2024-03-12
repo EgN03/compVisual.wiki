@@ -1,0 +1,1 @@
+Bem vindo a Wiki de computação visual! 
