@@ -32,8 +32,11 @@
 ### [Formato PCX - UFF](http://profs.ic.uff.br/~aconci/curso/FormatoPCX.htm)
 ### [Encyclopedia of Graphics File Formats - Murray e vanRyper, 1996](https://vintageapple.org/macbooks/pdf/Graphics_File_Formats_Second_Edition_1996.pdf)
 
-Grupo - Comp. Paralela - 07N:
-Enrique Granado - 10276914
-Enzo Damato - 10175268
-Gabriel Santos - 10388025
-Paulo Henrique Camargo - 10389453
+## Grupo - Comp. Paralela - 07N:
+* Enrique Granado - 10276914
+* Enzo Damato - 10175268
+* Gabriel Santos - 10388025
+* Paulo Henrique Camargo - 10389453
+
+
+![eee](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGRqY21haGhxbHJ2bGc5YmdhYjViYnh3dnh1MzlsM3Rzd3JvaWd3NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgmEfNLU55h0f0k/giphy.gif)
