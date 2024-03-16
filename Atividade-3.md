@@ -30,3 +30,9 @@
 ### Fontes:
 ### [Adobe - Arquivos PCX.](https://www.adobe.com/br/creativecloud/file-types/image/raster/pcx-file.html)
 ### [Encyclopedia of Graphics File Formats” (Murray e vanRyper, 1996) ][Formato PCX - UFF](http://profs.ic.uff.br/~aconci/curso/FormatoPCX.htm)(https://vintageapple.org/macbooks/pdf/Graphics_File_Formats_Second_Edition_1996.pdf)
+
+Grupo - Comp. Paralela - 07N:
+Enrique Granado - 10276914
+Enzo Damato - 10175268
+Gabriel Santos - 10388025
+Paulo Henrique Camargo - 10389453
