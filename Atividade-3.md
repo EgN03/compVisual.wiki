@@ -24,6 +24,9 @@
 ## 3. Paleta de Cores (Color Palette)
 * No final do arquivo PCX, normalmente após os dados de imagem, há uma paleta de cores que lista as cores usadas na imagem, principalmente se a imagem for colorida. Cada entrada na paleta é geralmente codificada em 24 bits (8 bits para vermelho, 8 bits para verde e 8 bits para azul), mas em alguns casos pode ser codificada em 8 bits (256 cores). A informação da paleta de cores dentro de um arquivo PCX varia de acordo com a versão do arquivo. A paleta EGA de 16 cores é usada para imagens CGA. Para imagens VGA de 256 cores, uma nova paleta é anexada ao final do arquivo. Detectar a presença da paleta VGA pode ser complicado, e sua localização varia dependendo do tamanho do arquivo. A paleta VGA é usada para exibir os dados de imagem, e se as cores não são exibidas corretamente, a paleta pode ser desativada alterando o número da versão no cabeçalho do arquivo. A paleta VGA é uma extensão da paleta EGA, com valores RGB que variam de 0 a 63, e é organizada em triples para cada uma das 256 cores possíveis.
 
+## 4. Informações de Preenchimento (Padding)
+* O formato PCX inclui informações de preenchimento para garantir que o tamanho total do arquivo seja um múltiplo de uma unidade específica, geralmente de 512 bytes. Esses bytes adicionais, geralmente preenchidos com zeros, vêm após a paleta de cores e não afetam a visualização da imagem. Embora o PCX seja conhecido por sua simplicidade, sua eficiência de compressão é limitada em comparação com formatos mais modernos, como JPEG ou PNG.
+
 ### Fontes:
 ### [Adobe - Arquivos PCX.](https://www.adobe.com/br/creativecloud/file-types/image/raster/pcx-file.html)
 ### [Encyclopedia of Graphics File Formats” (Murray e vanRyper, 1996) ][Formato PCX - UFF](http://profs.ic.uff.br/~aconci/curso/FormatoPCX.htm)(https://vintageapple.org/macbooks/pdf/Graphics_File_Formats_Second_Edition_1996.pdf)
