@@ -7,3 +7,15 @@
 
 ## Fontes: 
 ### [How PNG Works](https://medium.com/@duhroach/how-png-works-f1174e3cc7b7)
+
+
+# Arquivos de imagens PCX
+
+## Um pouco a imagem PCX
+ O formato de arquivo de imagem PCX (Personal Computer eXchange) foi bastante popular nas décadas de 1980 e 1990, especialmente para gráficos de computador em sistemas baseados em DOS. Originado com o PC Paintbrush da ZSoft e popularizado pela Microsoft, o PCX foi inicialmente limitado a 16 cores devido às restrições da tecnologia EGA. No entanto, foi revisado para suportar até 256 cores com o VGA e, na última revisão, permitindo imagens de 24 bits, adequando-se à tecnologia gráfica moderna. PCX é adaptável a diferentes tipos de hardware de exibição e utiliza uma forma de compressão RLE, cuja eficácia varia de acordo com a complexidade da imagem e o número de cores utilizadas.
+
+
+
+### Fontes:
+### [Adobe - Arquivos PCX.](https://www.adobe.com/br/creativecloud/file-types/image/raster/pcx-file.html)
+### [Encyclopedia of Graphics File Formats” (Murray e vanRyper, 1996) ][Formato PCX - UFF](http://profs.ic.uff.br/~aconci/curso/FormatoPCX.htm)(https://vintageapple.org/macbooks/pdf/Graphics_File_Formats_Second_Edition_1996.pdf)
