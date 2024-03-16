@@ -39,4 +39,4 @@
 * Paulo Henrique Camargo - 10389453
 
 
-![eee](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGRqY21haGhxbHJ2bGc5YmdhYjViYnh3dnh1MzlsM3Rzd3JvaWd3NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgmEfNLU55h0f0k/giphy.gif)
+<img src="[![image](https://github.com/EgN03/compVisual/assets/83346303/16ea7446-754d-4363-87ba-ea0937abc8c5)](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjBhd3JucjNidm9jYm56MjhocWhraWdyanc4anZ3Zm92YTEzZmt5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bZQvimlS7kuGc/giphy.gif)" >
