@@ -21,6 +21,8 @@
 ## 2. Dados de Imagem (Image Data):
 * A seção de dados de imagem de um arquivo PCX sucede o cabeçalho e abriga os pixels que compõem a imagem. Tipicamente compactados utilizando o método de compactação Run-Length Encoding (RLE), onde as repetições de pixels são representadas por um valor de contador, em vez de armazenar cada pixel individualmente. Adicionalmente, as coordenadas X e Y definem a posição e o tamanho da imagem na tela, enquanto o início e o fim da imagem são determinados pelas coordenadas XStart, YStart, XEnd e YEnd. Este formato permite imagens de até 65.535x65.535 pixels.
 
+## 3. Paleta de Cores (Color Palette)
+* No final do arquivo PCX, normalmente após os dados de imagem, há uma paleta de cores que lista as cores usadas na imagem, principalmente se a imagem for colorida. Cada entrada na paleta é geralmente codificada em 24 bits (8 bits para vermelho, 8 bits para verde e 8 bits para azul), mas em alguns casos pode ser codificada em 8 bits (256 cores). A informação da paleta de cores dentro de um arquivo PCX varia de acordo com a versão do arquivo. A paleta EGA de 16 cores é usada para imagens CGA. Para imagens VGA de 256 cores, uma nova paleta é anexada ao final do arquivo. Detectar a presença da paleta VGA pode ser complicado, e sua localização varia dependendo do tamanho do arquivo. A paleta VGA é usada para exibir os dados de imagem, e se as cores não são exibidas corretamente, a paleta pode ser desativada alterando o número da versão no cabeçalho do arquivo. A paleta VGA é uma extensão da paleta EGA, com valores RGB que variam de 0 a 63, e é organizada em triples para cada uma das 256 cores possíveis.
 
 ### Fontes:
 ### [Adobe - Arquivos PCX.](https://www.adobe.com/br/creativecloud/file-types/image/raster/pcx-file.html)
