@@ -6,4 +6,4 @@ Bem vindo a Wiki de computação visual!
 
 ## [Atividade 3 (Formatos de Imagem)](https://github.com/EgN03/compVisual/wiki/Atividade-3)
 
-## [Atividade 4 (Atividade Prática 1)] (https://github.com/EgN03/compVisual/blob/main/CompVis_AP1.ipynb)
+## [Atividade 4 (Atividade Prática 1)](https://github.com/EgN03/compVisual/blob/main/CompVis_AP1.ipynb)
